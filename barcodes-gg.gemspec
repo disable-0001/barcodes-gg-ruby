@@ -19,7 +19,6 @@ Gem::Specification.new do |s|
   s.metadata = {
     "source_code_uri" => "https://github.com/disable-0001/barcodes-gg-ruby",
     "documentation_uri" => "https://barcodes.gg/guide/docs/introduction/",
-    "bug_tracker_uri" => "https://github.com/disable-0001/barcodes-gg-ruby/issues",
-    "rubygems_mfa_required" => "true"
+    "bug_tracker_uri" => "https://github.com/disable-0001/barcodes-gg-ruby/issues"
   }
 end
